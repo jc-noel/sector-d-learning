@@ -9,3 +9,7 @@ When the owner requests a review, read the portal's `DATA` object in `index.html
 Progress is local to each browser. Export and import via the Updates page to transfer it. The learning path and demonstrations are suggested teaching aids, not project requirements.
 
 Initial checkpoint: 2026-12-10 / 4d8f79f96737830fdaaa82ed04a0b00608ddebfe. Static code inspection; no application build/test run.
+
+## Practice guides
+
+Every guided topic should have an original small practice task in `DATA.practice`, keyed by its stable topic ID. Include a challenge, C# starter code (intentionally incomplete), expected results, a hint, a stretch task, and optionally a reputable free resource. Add a matching practice entry whenever adding a new guided topic; revise existing exercises when appropriate without changing IDs. Keep reading and practice progress independent. Both are stored locally and included in the schema-1 export (older exports without `practiced` remain supported). Learning-only updates should add a changelog entry without changing the application review checkpoint.
