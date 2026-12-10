@@ -1,5 +1,7 @@
 # Sector D Learning Atlas
 
+**[Open the Sector D Learning Atlas](https://jc-noel.github.io/sector-d-learning/)**
+
 Static, self-contained educational website. Open `index.html` in a browser or publish it using GitHub Pages (main branch, root directory). No build step, API keys, analytics, external scripts or dependencies.
 
 ## Updating the portal
