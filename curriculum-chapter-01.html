@@ -1,0 +1,1018 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>Curriculum · Sector D Learning Atlas</title><style>
+:root{--bg:#090d12;--panel:#111820;--line:#293643;--muted:#a3b1bf;--text:#e6e4dd;--coral:#f47b65;--cyan:#6de5e5;--slate:#344653}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.65 system-ui,-apple-system,sans-serif}header{border-bottom:1px solid var(--line);background:#090d12}header>div{max-width:1240px;margin:auto;padding:17px 24px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.brand{font-weight:700;letter-spacing:.05em}.brand small{display:block;font:11px ui-monospace,monospace;color:var(--muted);letter-spacing:.1em}.mark{display:inline-block;color:var(--coral);border:1px solid var(--coral);padding:0 8px;margin-right:10px}a{color:var(--cyan);text-underline-offset:3px}button,input{font:inherit}button{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:6px;padding:8px 13px;cursor:pointer}button:hover{color:var(--cyan);border-color:var(--cyan)}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}button.primary{background:var(--coral);color:var(--bg);font-weight:700;border:0}button:disabled{opacity:.5;cursor:default}.wrap{max-width:1240px;margin:auto;padding:24px;display:grid;grid-template-columns:260px minmax(0,1fr);gap:28px}aside{align-self:start;position:sticky;top:15px;max-height:calc(100vh - 30px);overflow:auto;padding:2px}aside button{width:100%;text-align:left;border:1px solid transparent;background:transparent;margin:2px 0;line-height:1.4}aside button[aria-current="page"]{background:var(--panel);border-color:var(--coral)}aside button span{display:block;color:var(--muted);font-size:11px}aside h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:15px 10px 5px}.panel{border:1px solid var(--line);background:var(--panel);border-radius:9px;padding:20px;margin:14px 0}.eyebrow{font:12px ui-monospace,monospace;letter-spacing:.12em;color:var(--coral);text-transform:uppercase}.muted,small{color:var(--muted)}h1{font-size:clamp(29px,4vw,44px);line-height:1.12;letter-spacing:-.035em;margin:10px 0 14px}h2{font-size:22px;line-height:1.3;margin:28px 0 12px}h3{font-size:17px;line-height:1.35;margin:14px 0 8px}p{margin:9px 0 13px}li{margin:5px 0}ol,ul{padding-left:25px}pre{background:var(--bg);border:1px solid var(--line);padding:14px;overflow:auto;border-radius:6px;white-space:pre;line-height:1.55}code,pre{font:13px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace}code{color:#c5d9df}.notice{border-left:3px solid var(--coral);padding:10px 15px;background:#171d25;border-radius:0 5px 5px 0;margin:12px 0}.label{font-size:11px;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);font-weight:600}.question{border-top:1px solid var(--line);padding:16px 0;min-width:0}fieldset{border:0;margin:0;padding:0;min-width:0}legend{white-space:pre-wrap;font-weight:600;max-width:100%;overflow-wrap:anywhere}.option{display:flex;gap:10px;align-items:baseline;border:1px solid var(--line);border-radius:6px;padding:8px 12px;margin:7px 0;cursor:pointer;background:var(--bg)}input[type=radio],input[type=checkbox]{accent-color:var(--cyan);flex:none}.feedback{padding:10px 12px;border-left:2px solid var(--cyan);background:var(--bg);margin:8px 0;white-space:pre-wrap}.feedback[hidden]{display:none}.actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:16px}.checks label{display:flex;align-items:center;gap:9px;margin:8px 0}.progress{height:6px;background:var(--line);border-radius:5px;overflow:hidden;margin:9px 0}.progress span{display:block;background:var(--cyan);height:100%}details{border:1px solid var(--line);border-radius:6px;background:var(--bg);padding:9px 12px;margin:8px 0}summary{cursor:pointer;color:var(--cyan)}.table-scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}td,th{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-size:12px}.footer{margin-top:30px;padding-top:20px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}.roadmap{list-style:none;padding:0}.roadmap li{display:flex;gap:12px;border-bottom:1px solid var(--line);padding:12px 0;align-items:baseline}.roadmap li small{margin-left:auto;text-align:right}.roadmap b{color:var(--coral);font:13px ui-monospace,monospace}#message{color:var(--cyan)}@media(max-width:760px){.wrap{display:block;padding:16px}aside{position:static;max-height:none;margin-bottom:18px;display:grid;grid-template-columns:1fr 1fr;gap:3px}aside h2,aside .nav-progress{grid-column:1/-1}aside button{font-size:13px}.panel{padding:14px}header>div{padding:12px 16px}td,th{padding:8px}h1{font-size:31px}}@media print{header,aside,.actions,.checks,.option input{display:none}.wrap{display:block}body,.panel,pre{background:white;color:black}.panel{border-color:#aaa}a,code,.muted,small,.eyebrow{color:#444}}
+</style></head><body><header><div><div class="brand"><span class="mark">D</span> LEARNING ATLAS<small>APPLIED COMPUTER SCIENCE WITH C#</small></div><a href="index.html">Knowledge Atlas ←</a></div></header><div class="wrap"><aside id="nav" aria-label="Curriculum navigation"></aside><main id="main" tabindex="-1"></main></div><script>
+const COURSE={
+  "lessons": [
+    {
+      "id": "ch01-s01",
+      "title": "Understanding programs, compilation and execution",
+      "prereq": "None. Use a terminal and a plain text editor; no C# knowledge is assumed.",
+      "objectives": [
+        "Create, edit, build and run a console project.",
+        "Distinguish source code, compiler, runtime, output and errors.",
+        "Trace a sequence of statements and predict its output."
+      ],
+      "theory": [
+        "A program is a precise set of instructions. A developer describes behavior in source code; the machine executes an implementation of those instructions. An algorithm is the steps that solve a problem, independently of the language used to express them. For now, those steps are a simple sequence.",
+        "C# is a language; .NET is a platform that includes a runtime, libraries and tools. The SDK contains the compiler and commands for creating and building projects. The compiler checks language rules and ordinarily translates C# into intermediate language (IL) plus metadata. At execution the runtime loads that program and commonly uses just-in-time compilation to turn IL into machine instructions. Other deployment modes exist; you do not need them here.",
+        "A console application communicates through text. Source files are not the same as output, and a successful compilation does not prove the program does what you intended. A syntax error can stop compilation; a program with valid syntax can still produce an incorrect result."
+      ],
+      "syntax": [
+        "In your terminal, run dotnet --info to inspect the installed SDK. Use a new folder separate from Sector D. These lessons assume a modern supported .NET console template with C# 10 or later (top-level statements and nullable-reference syntax). The existing project notes reported .NET 11.0.100; your current learning environment has not been rechecked. If dotnet is unavailable, install a supported SDK before proceeding.",
+        "Run these commands separately in the terminal (not in Program.cs):",
+        "Replace the entire Program.cs with one example at a time. The .csproj file records project settings; leave it alone. dotnet build checks/compiles the project; dotnet run builds as needed and launches it. Run from the directory containing the project file. The template may contain a greeting; replace it rather than adding a second program.",
+        "using System; makes the System namespace available by short names such as Console. Treat it as explained boilerplate until Chapter 2. Console.WriteLine(\"text\"); calls a library operation and prints text followed by a newline. The parentheses contain its argument, double quotes delimit a string literal, and the semicolon ends the statement. C# is case-sensitive. // begins a comment that is ignored during execution. Top-level statements let you write the entry-point instructions directly; the compiler provides the surrounding entry-point structure."
+      ],
+      "setup": "dotnet --info\ndotnet new console -n Chapter01\ncd Chapter01\ndotnet build\ndotnet run",
+      "examples": [
+        {
+          "title": "A sequence of instructions",
+          "code": "using System;\n\n// Three statements run in order.\nConsole.WriteLine(\"Wake up.\");\nConsole.WriteLine(\"Open the gate.\");\nConsole.WriteLine(\"Enter the ruins.\");",
+          "output": "Wake up.\nOpen the gate.\nEnter the ruins.",
+          "reasoning": "Read top to bottom. The comment produces no output. Each call writes one line."
+        }
+      ],
+      "misconception": "Deleting a semicolon after a call makes that statement invalid. Writing Console.Writeline instead of Console.WriteLine refers to a different, nonexistent member. Restore the correct spelling and punctuation; the compiler checks syntax and member names, not whether the story makes sense.",
+      "quiz": [
+        {
+          "prompt": "Which command builds the project without launching the application?",
+          "choices": [
+            "dotnet run",
+            "dotnet build",
+            "dotnet new console",
+            "dotnet --info"
+          ],
+          "answer": 1,
+          "feedback": [
+            "run launches the program after building as needed.",
+            "build compiles and reports build diagnostics.",
+            "new creates a project from a template.",
+            "--info reports the SDK/runtime environment."
+          ]
+        },
+        {
+          "prompt": "Predict the output:\nConsole.WriteLine(\"B\");\n// Console.WriteLine(\"A\");\nConsole.WriteLine(\"C\");",
+          "choices": [
+            "B, then C",
+            "A, B, C",
+            "B, A, C",
+            "C, then B"
+          ],
+          "answer": 0,
+          "feedback": [
+            "The commented line is ignored; the other calls run in order.",
+            "The line containing A is a comment.",
+            "The line containing A is a comment.",
+            "The two executable statements appear in the opposite order."
+          ]
+        },
+        {
+          "prompt": "A program builds but prints the wrong room description. What does this establish?",
+          "choices": [
+            "The runtime is absent",
+            "The compiler must have failed",
+            "The program may contain a logic error",
+            "The source file must be empty"
+          ],
+          "answer": 2,
+          "feedback": [
+            "The observed output shows execution occurred.",
+            "A successful build is given.",
+            "Valid syntax can express incorrect behavior.",
+            "An empty source file is not established by incorrect output."
+          ]
+        }
+      ],
+      "guided": {
+        "title": "First console scene",
+        "objective": "Build and run, sequence output, repair a syntax error.",
+        "task": "Write a three-line arrival scene for a station. Then remove a semicolon, run dotnet build, read the first diagnostic, restore it and run again. No variables yet.",
+        "cases": [
+          "Output appears in the exact order you intended.",
+          "The deliberate missing semicolon causes a build error; restoring it permits a build."
+        ],
+        "hints": [
+          "Start with the first printed line only.",
+          "Compare the failed line and its punctuation to a working call."
+        ],
+        "stretch": "Add a blank line using Console.WriteLine(\"\")."
+      },
+      "independent": {
+        "title": "Emergency transmission",
+        "objective": "Translate a small specification into statements.",
+        "task": "Without copying the example, print four lines: a title, an empty line, an instruction, and an end marker. Use the literal text in the acceptance cases.",
+        "cases": [
+          "DISTRESS SIGNAL",
+          "(an empty line)",
+          "Proceed to the exit.",
+          "END"
+        ],
+        "hints": [],
+        "stretch": "Change the title while preserving the remaining output."
+      },
+      "review": "Explain the difference between source code, building and running. Save your working Program.cs and a note of the diagnostic you fixed. Next you will represent information rather than hard-code every output.",
+      "refs": [
+        [
+          "Microsoft Learn: top-level statements",
+          "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/program-structure/top-level-statements"
+        ],
+        [
+          "Atlas: .NET SDK, runtime and project files",
+          "index.html#library"
+        ]
+      ]
+    },
+    {
+      "id": "ch01-s02",
+      "title": "Variables, data types and operators",
+      "prereq": "1.1: sequential execution, literals, console output, building and running.",
+      "objectives": [
+        "Declare, initialize, read and update typed variables.",
+        "Choose int, double, bool and string for small modeling tasks.",
+        "Predict arithmetic and distinguish integer division from real-valued division.",
+        "Trace state changes and format readable output."
+      ],
+      "theory": [
+        "State is the information a program currently remembers. A variable gives a name to a storage location that contains a value. Its type constrains the values and operations available. A useful model chooses state that is necessary for the problem; health, remaining energy and room number are examples.",
+        "An expression computes a value. A statement performs an action. An assignment evaluates the right side using the current state, then stores the result in the left-side variable. This is not a mathematical equality: health = health - 2 is a change of state. A local variable must be assigned before you read it.",
+        "Use int for small whole numbers (32-bit signed), double for fractional approximations, bool for true/false and string for text. Doubles are approximate rather than arbitrary-precision real numbers. Keep exercise integers comfortably within their supported range; overflow and precise numerical reasoning come later."
+      ],
+      "syntax": [
+        "Declarations combine type, name and optional initial value: int health = 10; double speed = 1.5; bool hasKey = false; string name = \"Nova\";. The decimal point in a C# numeric literal is a period. Use descriptive camelCase variable names. const int maxHealth = 10; declares a value that cannot be reassigned.",
+        "Use +, -, *, / and % for addition, subtraction, multiplication, division and remainder. Multiplication/division/remainder bind more tightly than addition/subtraction; parentheses make intent explicit. With two int operands, / produces an int quotient truncated toward zero. 7 / 2 is 3; 7.0 / 2 is 3.5. Convert before dividing if you need a fractional result: (double)total / count. Never divide by integer zero.",
+        "health = health - 2; and health -= 2; have the same result for this int variable. health++; adds one. Text interpolation $\"Health: {health}\" inserts the current value into a string. Ordinary quotes without $ do not substitute variables. Console.WriteLine can also print a numeric or Boolean value directly."
+      ],
+      "examples": [
+        {
+          "title": "Track inventory state",
+          "code": "using System;\n\nint supplies = 12;\nint used = 5;\nsupplies = supplies - used;\nsupplies += 2;\nConsole.WriteLine($\"Supplies: {supplies}\");",
+          "output": "Supplies: 9",
+          "reasoning": "Trace supplies: 12 → 7 → 9. used remains 5."
+        },
+        {
+          "title": "Quotient and remainder",
+          "code": "using System;\n\nint items = 7;\nint crates = 2;\nConsole.WriteLine(items / crates);\nConsole.WriteLine(items % crates);\nConsole.WriteLine((double)items / crates);",
+          "output": "3\n1\n3.5 (decimal separator may vary with locale)",
+          "reasoning": "The first two results are integers. Casting items to double before division makes the third quotient fractional."
+        }
+      ],
+      "misconception": "double average = 7 / 2; stores 3.0, not 3.5. The integer division occurs before the assignment conversion. Write 7.0 / 2 or cast an operand first.",
+      "quiz": [
+        {
+          "prompt": "What is health after int health = 10; health -= 3; health++;?",
+          "choices": [
+            "6",
+            "7",
+            "8",
+            "10"
+          ],
+          "answer": 2,
+          "feedback": [
+            "The increment adds one, not subtracts one.",
+            "This is the value before the increment.",
+            "10 − 3 + 1 = 8.",
+            "Both assignments change the state."
+          ]
+        },
+        {
+          "prompt": "What value is stored by double result = 9 / 4;?",
+          "choices": [
+            "2.25",
+            "2",
+            "1",
+            "4"
+          ],
+          "answer": 1,
+          "feedback": [
+            "Both operands are int; truncation happens before conversion.",
+            "Integer division yields 2, then assignment converts it to double.",
+            "1 is the remainder, not the quotient.",
+            "4 is the divisor."
+          ]
+        },
+        {
+          "prompt": "Which type directly expresses whether a door is unlocked?",
+          "choices": [
+            "int",
+            "double",
+            "string",
+            "bool"
+          ],
+          "answer": 3,
+          "feedback": [
+            "An integer can encode a flag but does not directly express truth values.",
+            "A floating-point value models numbers.",
+            "Text can describe the state but is not a Boolean.",
+            "bool contains true or false."
+          ]
+        }
+      ],
+      "guided": {
+        "title": "Resource balance",
+        "objective": "Choose typed state and update it.",
+        "task": "Store 25 credits, a purchase costing 7 and a reward of 4. Subtract the purchase, add the reward and print the final balance using interpolation. Then compute how many groups of 3 fit in the balance and how many credits remain.",
+        "cases": [
+          "Credits: 22",
+          "Groups: 7",
+          "Remainder: 1"
+        ],
+        "hints": [
+          "Trace the balance after each change on paper.",
+          "The quotient and remainder are different operations."
+        ],
+        "stretch": "Change the initial balance to 26 and predict results before running."
+      },
+      "independent": {
+        "title": "Energy ledger",
+        "objective": "Use variables, arithmetic, and readable output in an unfamiliar context.",
+        "task": "A rover has 30 energy. Three transmissions each cost 4. It then recharges 5. Print remaining energy and the average energy available to 4 future tasks as a double. Do not hard-code the calculated results.",
+        "cases": [
+          "Energy: 23",
+          "Average: 5.75 (decimal separator may vary)"
+        ],
+        "hints": [],
+        "stretch": "Declare the number of future tasks as a variable and try 2."
+      },
+      "review": "Explain why the same expression can produce different results with int and double operands. For each calculation, trace state before and after the assignment. Next you will decide whether an operation is allowed.",
+      "refs": [
+        [
+          "Microsoft Learn: arithmetic operators",
+          "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/arithmetic-operators"
+        ],
+        [
+          "Microsoft Learn: built-in types",
+          "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/built-in-types"
+        ]
+      ]
+    },
+    {
+      "id": "ch01-s03",
+      "title": "Boolean logic and conditional statements",
+      "prereq": "1.1–1.2: statements, variables, types, assignments and expressions.",
+      "objectives": [
+        "Evaluate comparisons and Boolean combinations.",
+        "Choose between branches with if, else if and else.",
+        "Read a text command and handle invalid input or end-of-input.",
+        "Test decisions at thresholds and explain branch order."
+      ],
+      "theory": [
+        "Selection changes which instructions execute according to a condition. A predicate is an expression that evaluates to true or false. This allows the same program to behave differently as inputs or state change. The computer evaluates the exact rules you write, not your intention.",
+        "AND requires both conditions to be true; OR requires at least one (including both); NOT reverses a truth value. For short-circuit AND, a false left operand already decides the result. For short-circuit OR, a true left operand decides the result. C# does not evaluate the right operand in those cases.",
+        "An if / else if / else chain selects the first true branch, or the final else if none match. Separate if statements are independent and may both run. Boundary values deserve special attention: greater than 5 excludes 5, while greater than or equal to 5 includes it."
+      ],
+      "syntax": [
+        "Comparisons: == equal, != not equal, < less than, <= at most, > greater than, >= at least. A single = assigns; == compares. && means AND, || means OR, ! means NOT. Use parentheses around groups to make the intended order clear.",
+        "Write if (condition) { statements } else if (otherCondition) { statements } else { statements }. Blocks use braces. You can nest a condition in a branch, but prefer a simple rule when possible.",
+        "Console.ReadLine() reads a line of text and waits for input when using an interactive terminal. It can return null if the input stream ends. string? command = Console.ReadLine(); is a nullable string declaration: the value may be text or null (no value). This limited use of nullable syntax is taught here so end-of-input can be handled. Empty input \"\" is not null. Compare to literal commands with ==; these comparisons are case-sensitive. Do not call members on a possibly null value. For now, use exact lower-case commands; no numeric parsing required."
+      ],
+      "examples": [
+        {
+          "title": "Check access",
+          "code": "using System;\n\nint energy = 5;\nbool hasKey = true;\nif (energy >= 5 && hasKey)\n{\n    Console.WriteLine(\"Access granted.\");\n}\nelse\n{\n    Console.WriteLine(\"Access denied.\");\n}",
+          "output": "Access granted.",
+          "reasoning": "5 satisfies the inclusive threshold and hasKey is true. Both are required."
+        },
+        {
+          "title": "Read a command",
+          "code": "using System;\n\nConsole.WriteLine(\"Choose enter or wait:\");\nstring? command = Console.ReadLine();\nif (command == null)\n{\n    Console.WriteLine(\"Input ended.\");\n}\nelse if (command == \"enter\")\n{\n    Console.WriteLine(\"You enter.\");\n}\nelse if (command == \"wait\")\n{\n    Console.WriteLine(\"You wait.\");\n}\nelse\n{\n    Console.WriteLine(\"Unknown command.\");\n}",
+          "output": "Input enter → You enter.\nInput wait → You wait.\nOther text or an empty line → Unknown command.\nEnd-of-input → Input ended.",
+          "reasoning": "Each run prints the prompt and chooses exactly one response."
+        }
+      ],
+      "misconception": "Two separate if statements can both run. An else attaches to its associated if, not to every earlier if. Use one chain when outcomes are mutually exclusive.",
+      "quiz": [
+        {
+          "prompt": "For int energy = 5; bool hasKey = false;, what is energy >= 5 && hasKey?",
+          "choices": [
+            "true",
+            "false",
+            "5",
+            "null"
+          ],
+          "answer": 1,
+          "feedback": [
+            "The second required condition is false.",
+            "AND requires both conditions; the key condition is false.",
+            "A comparison and AND produce a bool.",
+            "Both operands are defined Boolean conditions."
+          ]
+        },
+        {
+          "prompt": "Which condition permits entry with a key OR at least 10 credits?",
+          "choices": [
+            "hasKey && credits >= 10",
+            "!hasKey && credits >= 10",
+            "hasKey || credits > 10",
+            "hasKey || credits >= 10"
+          ],
+          "answer": 3,
+          "feedback": [
+            "This requires both, not either.",
+            "This excludes people with a key.",
+            "Exactly 10 credits without a key would fail.",
+            "Either condition is sufficient and exactly 10 is included."
+          ]
+        },
+        {
+          "prompt": "With score = 10, what prints?\nif (score >= 5) { Console.WriteLine(\"A\"); }\nelse if (score >= 10) { Console.WriteLine(\"B\"); }",
+          "choices": [
+            "A",
+            "B",
+            "A then B",
+            "Neither"
+          ],
+          "answer": 0,
+          "feedback": [
+            "The first condition succeeds, so the chain skips the later branch.",
+            "The first branch has already been selected.",
+            "An else-if chain chooses at most one branch.",
+            "The first condition is true."
+          ]
+        }
+      ],
+      "guided": {
+        "title": "Charging terminal",
+        "objective": "Read and classify input; test a boundary.",
+        "task": "Start with 5 energy. Accept the exact command charge. If energy is below 10, add 5 and print the new energy; otherwise print Full. On null input print Input ended; on other commands print Unknown command. Run several fresh sessions, changing the initial energy to 10 for the full case.",
+        "cases": [
+          "5, charge → 10",
+          "10, charge → Full",
+          "5, other or empty → Unknown command",
+          "end-of-input → Input ended"
+        ],
+        "hints": [
+          "Decide which branch checks input before checking energy.",
+          "An if can be nested in the charge branch."
+        ],
+        "stretch": "With initial energy 8, cap the final energy at 10 with an additional conditional."
+      },
+      "independent": {
+        "title": "Airlock authorization",
+        "objective": "Use Boolean expressions and independent testing.",
+        "task": "Write a program with bool hasBadge, int pressure and a command read from the console. Permit open only when hasBadge is true and pressure is at least 80 and at most 100 inclusive. Distinguish denied, unknown command and end-of-input. Print one outcome.",
+        "cases": [
+          "badge true, pressure 80, open → Open",
+          "badge true, pressure 100, open → Open",
+          "badge true, pressure 79 or 101, open → Denied",
+          "badge false, pressure 90, open → Denied",
+          "other or empty command → Unknown",
+          "end-of-input → Input ended"
+        ],
+        "hints": [],
+        "stretch": "Add a separate emergency command that always prints Alarm without opening the lock."
+      },
+      "review": "Explain why && differs from ||, why == differs from =, and which branches run at an exact threshold. Next you will repeatedly read commands instead of restarting for every decision.",
+      "refs": [
+        [
+          "Microsoft Learn: selection statements",
+          "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/selection-statements"
+        ],
+        [
+          "Microsoft Learn: Boolean operators",
+          "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/boolean-logical-operators"
+        ]
+      ]
+    },
+    {
+      "id": "ch01-s04",
+      "title": "Loops and control flow",
+      "prereq": "1.1–1.3: mutable state, Boolean expressions, branches and input.",
+      "objectives": [
+        "Trace while and for loops including zero iterations.",
+        "Design a loop with a condition and state change that make termination possible.",
+        "Use break and continue intentionally.",
+        "Implement a command loop that handles invalid input and end-of-input."
+      ],
+      "theory": [
+        "Iteration repeats a block. A while loop checks its condition before each iteration; when it is false, the loop ends. A for loop packages initialization, condition and update together, often for a known count. Either can execute zero times. The loop body may change state so the next test produces a different result.",
+        "A loop invariant is a property that should remain true throughout repeated operations (for example, a counter never becomes negative). An exit condition describes when repetition stops. For a count-down, a nonnegative counter that decreases on each pass provides a simple termination argument. An interactive loop also depends on a user eventually choosing to exit or input ending.",
+        "An off-by-one error occurs when a loop repeats once too many or too few times. A loop that never changes the state controlling its condition can run indefinitely. A command loop is intentionally ongoing until an exit event; invalid commands need not advance game state."
+      ],
+      "syntax": [
+        "while (condition) { ... } checks before the body. for (int i = 0; i < 3; i++) { ... } initializes i once, checks i < 3, executes the body, then increments i and repeats. It runs for i = 0, 1, 2. The loop variable declared in the header is scoped to the loop (scope is expanded in 1.5).",
+        "break exits the nearest enclosing loop. continue skips the rest of the current iteration, returning to the condition for while or the update then condition for for. Do not use continue in a count-down before the counter update unless you intend to skip it.",
+        "For repeated commands, a bool running can control a while loop. Read input within each iteration, handle null or quit, and update state only for valid commands. Avoid an accidental extra semicolon after the loop header. If a mistake creates an infinite loop in the terminal, Ctrl+C normally interrupts it."
+      ],
+      "examples": [
+        {
+          "title": "Countdown",
+          "code": "using System;\n\nint count = 3;\nwhile (count > 0)\n{\n    Console.WriteLine(count);\n    count--;\n}\nConsole.WriteLine(\"Launch\");",
+          "output": "3\n2\n1\nLaunch",
+          "reasoning": "The condition is checked at 3, 2, 1 and 0. Zero is not printed."
+        },
+        {
+          "title": "Counted loop",
+          "code": "using System;\n\nfor (int i = 0; i < 4; i++)\n{\n    if (i == 2)\n    {\n        continue;\n    }\n    Console.WriteLine(i);\n}",
+          "output": "0\n1\n3",
+          "reasoning": "At i = 2 continue skips printing; the for update still increments i."
+        },
+        {
+          "title": "Command loop",
+          "code": "using System;\n\nint coins = 0;\nwhile (true)\n{\n    string? command = Console.ReadLine();\n    if (command == null || command == \"quit\")\n    {\n        break;\n    }\n    if (command == \"collect\")\n    {\n        coins++;\n        Console.WriteLine($\"Coins: {coins}\");\n    }\n    else\n    {\n        Console.WriteLine(\"Unknown command.\");\n    }\n}\nConsole.WriteLine(\"Goodbye.\");",
+          "output": "Input lines: collect, other, collect, quit\nOutput: Coins: 1\nUnknown command.\nCoins: 2\nGoodbye.",
+          "reasoning": "Input is read again on each pass. Only collect changes coins. Quit or null exits."
+        }
+      ],
+      "misconception": "for (int i = 0; i <= 4; i++) runs five times, not four. In a while loop, forgetting the counter update can prevent termination.",
+      "quiz": [
+        {
+          "prompt": "How many times does for (int i = 1; i <= 4; i++) execute its body?",
+          "choices": [
+            "3",
+            "4",
+            "5",
+            "0"
+          ],
+          "answer": 1,
+          "feedback": [
+            "The inclusive upper bound also permits 4, giving one more iteration.",
+            "The four body executions use 1, 2, 3 and 4.",
+            "The loop starts at 1, not 0.",
+            "The first condition is true."
+          ]
+        },
+        {
+          "prompt": "What prints?\nint n = 0;\nwhile (n > 0) { Console.WriteLine(n); n--; }\nConsole.WriteLine(\"Done\");",
+          "choices": [
+            "0 then Done",
+            "0 only",
+            "Done only",
+            "Nothing"
+          ],
+          "answer": 2,
+          "feedback": [
+            "The body is skipped because n > 0 is false.",
+            "The body never runs, and the final call does.",
+            "The initial test is false; only the following statement executes.",
+            "The statement after the loop still executes."
+          ]
+        },
+        {
+          "prompt": "Which behavior does break have inside a while loop?",
+          "choices": [
+            "Skips only this iteration",
+            "Restarts the loop",
+            "Resets the condition variable",
+            "Exits the nearest enclosing loop"
+          ],
+          "answer": 3,
+          "feedback": [
+            "That describes continue, not break.",
+            "break exits rather than restarting.",
+            "break does not reset variables.",
+            "Control moves to the statement after the nearest loop."
+          ]
+        }
+      ],
+      "guided": {
+        "title": "Supply counter",
+        "objective": "Trace a count-up and repeat input safely.",
+        "task": "Start with 0 supplies. Repeatedly read commands: take adds 2; show prints supplies; quit or end-of-input exits; other text prints Unknown. Do not change supplies on show or invalid input.",
+        "cases": [
+          "take, show, take, show, quit → 2 and 4 on show, then exit",
+          "show, quit → 0 then exit",
+          "other, show, quit → Unknown then 0",
+          "end-of-input exits"
+        ],
+        "hints": [
+          "Use one persistent supplies variable outside the loop.",
+          "Read a fresh command inside each iteration; decide when to exit."
+        ],
+        "stretch": "Add a capacity of 6 and refuse take when it would exceed capacity."
+      },
+      "independent": {
+        "title": "Battery drain",
+        "objective": "Implement a bounded loop and a repeatable decision.",
+        "task": "Start with energy 10. Repeatedly read move (cost 3) or quit. Refuse move if energy < 3; otherwise subtract 3 and print remaining energy. Print Unknown for other input. Exit cleanly on quit or end-of-input. Never allow negative energy.",
+        "cases": [
+          "move, move, move, move, quit → 7, 4, 1, Refused, exit",
+          "other, move, quit → Unknown, 7, exit",
+          "quit immediately → exit with no energy change",
+          "end-of-input → exit"
+        ],
+        "hints": [],
+        "stretch": "Add rest, restoring 2 energy up to a maximum of 10."
+      },
+      "review": "Trace the test, body and update in a table. Explain how your loop ends, including what happens on invalid commands and end-of-input. Next you will extract repeated behavior into functions.",
+      "refs": [
+        [
+          "Microsoft Learn: iteration statements",
+          "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/iteration-statements"
+        ],
+        [
+          "Atlas: Termination conditions",
+          "index.html#library"
+        ]
+      ]
+    },
+    {
+      "id": "ch01-s05",
+      "title": "Methods, parameters, return values and scope",
+      "prereq": "1.1–1.4: expressions, control flow and state changes.",
+      "objectives": [
+        "Define and call a typed local function.",
+        "Distinguish arguments, parameters, return values and void.",
+        "Explain scope and value-parameter behavior for int and bool.",
+        "Separate calculations from console interaction and remove duplication."
+      ],
+      "theory": [
+        "Decomposition breaks a large task into smaller operations. A function gives one operation a name, accepts inputs and may produce an output. A function can be called repeatedly with different arguments. A well-named operation helps explain the program without exposing every implementation detail at the call site.",
+        "A parameter is a named input in the function definition; an argument is the value or expression supplied at a call. A return value carries a result back to the caller. A void function performs an action without returning a value. Do not confuse returning a result with printing it.",
+        "Scope determines where a name is visible. A variable declared in a block is not available outside that block. Parameters and local variables inside a function are local to that call. With ordinary int or bool parameters, the function receives the argument value; reassigning the parameter does not reassign the caller’s variable. Reference semantics are taught later."
+      ],
+      "syntax": [
+        "In a top-level Program.cs, declare a local function such as static int Add(int a, int b) { return a + b; }. These are local functions rather than class members; they teach the same call/parameter/return concepts that Chapter 2 applies to methods on classes. static here prevents the local function from capturing surrounding local variables; pass state explicitly. Use PascalCase for function names.",
+        "int total = Add(2, 3); evaluates the call, binds the two parameters, executes the body and stores the returned value. A non-void function must return a compatible value on all normal execution paths. A void function can use return; to exit early, or finish its body normally.",
+        "A call can appear before a local function declaration in this file. Put declarations after your main instructions for readability. Blocks have scope: int cost declared inside an if block cannot be used after that block. Declare a needed result outside the block and ensure it is assigned before reading. Keep functions small and use explicit parameters rather than hidden state."
+      ],
+      "examples": [
+        {
+          "title": "Return a changed value",
+          "code": "using System;\n\nint health = 10;\nhealth = ApplyDamage(health, 3);\nConsole.WriteLine(health);\nConsole.WriteLine(ApplyDamage(2, 5));\n\nstatic int ApplyDamage(int health, int damage)\n{\n    int remaining = health - damage;\n    if (remaining < 0)\n    {\n        return 0;\n    }\n    return remaining;\n}",
+          "output": "7\n0",
+          "reasoning": "Assume nonnegative inputs. The caller explicitly stores the returned health. The function floors negative results at zero."
+        },
+        {
+          "title": "Void and returned values",
+          "code": "using System;\n\nint charge = 4;\nShowCharge(charge);\ncharge = AddCharge(charge);\nShowCharge(charge);\n\nstatic void ShowCharge(int value)\n{\n    Console.WriteLine($\"Charge: {value}\");\n}\n\nstatic int AddCharge(int value)\n{\n    return value + 2;\n}",
+          "output": "Charge: 4\nCharge: 6",
+          "reasoning": "ShowCharge prints; AddCharge calculates. Passing charge does not change it; storing the result does."
+        }
+      ],
+      "misconception": "Calling AddCharge(charge); and ignoring its returned result leaves charge unchanged. Likewise, a local variable declared inside a block cannot simply be read after the block.",
+      "quiz": [
+        {
+          "prompt": "What prints?\nint n = 4;\nIncrease(n);\nConsole.WriteLine(n);\nstatic int Increase(int value) { return value + 1; }",
+          "choices": [
+            "5",
+            "4",
+            "0",
+            "Nothing because the call is invalid"
+          ],
+          "answer": 1,
+          "feedback": [
+            "The result is not assigned back to n.",
+            "The ordinary int parameter is separate and the return value is discarded.",
+            "Nothing resets n.",
+            "Calling a returning function as a statement is allowed."
+          ]
+        },
+        {
+          "prompt": "Which signature defines a function that takes two int arguments and returns a bool?",
+          "choices": [
+            "static int CanMove(bool energy, bool cost)",
+            "static void CanMove(int energy, int cost)",
+            "static bool CanMove(int energy, int cost)",
+            "static bool CanMove()"
+          ],
+          "answer": 2,
+          "feedback": [
+            "This returns int and accepts bool parameters.",
+            "void returns no value.",
+            "The declared return type is bool and there are two int parameters.",
+            "There are no parameters."
+          ]
+        },
+        {
+          "prompt": "An int named cost is declared inside an if block. Can code after that block directly read cost?",
+          "choices": [
+            "Yes, if the condition was true",
+            "Yes, if the variable was assigned",
+            "Yes, if cost is positive",
+            "No, its name is out of scope"
+          ],
+          "answer": 3,
+          "feedback": [
+            "Scope is lexical, not determined by a runtime branch.",
+            "Assignment does not extend the scope.",
+            "The numeric value does not affect visibility.",
+            "A block-local name is not visible outside its declaring block."
+          ]
+        }
+      ],
+      "guided": {
+        "title": "Refuel calculation",
+        "objective": "Write and test a local function with a return value.",
+        "task": "Define a function Recharge(int energy, int amount, int maxEnergy) returning the new energy capped at maxEnergy. Assume nonnegative values with energy <= maxEnergy and small enough not to overflow. Call it with the cases and print the returned values.",
+        "cases": [
+          "Recharge(4, 3, 10) → 7",
+          "Recharge(8, 5, 10) → 10",
+          "Recharge(10, 0, 10) → 10"
+        ],
+        "hints": [
+          "The function should calculate a candidate value before checking the cap.",
+          "Return the candidate or the maximum; keep printing in the caller."
+        ],
+        "stretch": "Use the function in a command loop from 1.4."
+      },
+      "independent": {
+        "title": "Range checker and report",
+        "objective": "Combine a Boolean-returning function and a void function.",
+        "task": "Write IsInRange(int value, int min, int max), returning true for inclusive bounds (assume min <= max). Write Report(int value, bool allowed) printing the value and Allowed or Denied. Call both functions for the cases; do not duplicate the condition at the call site.",
+        "cases": [
+          "value 2, min 2, max 5 → Allowed",
+          "value 5, min 2, max 5 → Allowed",
+          "value 1 or 6, min 2, max 5 → Denied",
+          "value 3, min 2, max 5 → Allowed"
+        ],
+        "hints": [],
+        "stretch": "Test min == max."
+      },
+      "review": "Explain how a return differs from output and why storing a returned int is necessary to update caller state. Next you will plan, test and debug a larger program.",
+      "refs": [
+        [
+          "Microsoft Learn: local functions",
+          "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/local-functions"
+        ],
+        [
+          "Atlas: Static classes and methods; separation of concerns",
+          "index.html#library"
+        ]
+      ]
+    },
+    {
+      "id": "ch01-s06",
+      "title": "Debugging and problem decomposition",
+      "prereq": "1.1–1.5: all Chapter 1 language fundamentals.",
+      "objectives": [
+        "Separate compile-time, runtime and logic failures.",
+        "Trace state, reproduce a bug, isolate a cause and verify a fix.",
+        "Convert a specification into state, rules, operations and acceptance cases.",
+        "Use small manual regression checks and record changes."
+      ],
+      "theory": [
+        "Problem decomposition is a design process: identify what the program receives, what state must persist, which rules change it and what observable outputs establish success. Express a small scenario in plain language before writing code. Avoid designing future features until the current behavior is verified.",
+        "Debugging is a cycle of forming and testing hypotheses. A compile-time failure is reported before a successful build. A runtime failure occurs during execution, for example an integer division by zero. A logic failure is behavior that differs from the specification, even when execution succeeds. A trace records values at specific points so you can distinguish symptoms from causes.",
+        "A manual test has setup, action and expected outcome. Test ordinary cases, boundary cases and invalid input; after correcting a defect, rerun cases that previously worked (regression checks). An invariant states a rule that should always hold, such as 0 <= health <= maxHealth. Tests reveal defects but a few passing tests do not prove every input is correct."
+      ],
+      "syntax": [
+        "Start with dotnet build; read the first actionable compiler diagnostic and fix one cause at a time. With a logic bug, write down the smallest input sequence that reproduces it, compare expected and actual values, and add temporary Console.WriteLine tracing at the point state changes. Remove temporary tracing when done; do not remove meaningful output.",
+        "A debugger can pause at a breakpoint, inspect local variables and step through statements or function calls. Tool-specific steps vary by editor; manual trace output is sufficient for Chapter 1. No debugger extension is required for assessment.",
+        "Optional Git checkpoint: if Git is installed, run git --version, git init once in your learning project, then git status. Review files before staging. git add Program.cs stages that file; git diff --cached shows staged edits; git commit -m \"Checkpoint\" saves a local commit if identity is configured. Never stage secrets, bin/ or obj/; use a .gitignore for generated directories. Git is not required to pass this chapter."
+      ],
+      "examples": [
+        {
+          "title": "Trace and repair a boundary bug",
+          "code": "using System;\n\nint energy = 6;\nint cost = 6;\nif (energy > cost)\n{\n    energy -= cost;\n}\nConsole.WriteLine(energy);",
+          "output": "6 (actual; intentionally wrong for the stated rule)",
+          "reasoning": "Requirement: spend when energy is at least cost. For 6 and 6, energy > cost is false. Change > to >=; expected final energy is 0. Also verify energy 5 remains 5 and energy 7 becomes 1."
+        },
+        {
+          "title": "Isolate a calculation",
+          "code": "using System;\n\nConsole.WriteLine(CanSpend(3, 3));\nConsole.WriteLine(CanSpend(2, 3));\nConsole.WriteLine(CanSpend(4, 3));\n\nstatic bool CanSpend(int balance, int cost)\n{\n    return balance >= cost;\n}",
+          "output": "True\nFalse\nTrue",
+          "reasoning": "Each call isolates the decision from input and state updates. These are manual checks printed to the console, not an automated test suite."
+        }
+      ],
+      "misconception": "Fixing a symptom is not the same as fixing its cause. A program that avoids a crash by silently skipping every action may compile and run, but fails the requirements. Check valid cases as well as rejected ones.",
+      "quiz": [
+        {
+          "prompt": "A program runs, but a door opens at pressure 79 when the specification requires at least 80. What is this?",
+          "choices": [
+            "A syntax error",
+            "A logic error",
+            "An SDK installation failure",
+            "A compiler warning by definition"
+          ],
+          "answer": 1,
+          "feedback": [
+            "The code executed, so a syntax failure is not the observed issue.",
+            "The program runs but violates its intended rule.",
+            "The application is already running.",
+            "A wrong outcome is not necessarily diagnosed by a compiler."
+          ]
+        },
+        {
+          "prompt": "A function permits spending if balance >= cost. Which case specifically tests the inclusive boundary?",
+          "choices": [
+            "balance 2, cost 5",
+            "balance 9, cost 5",
+            "balance 5, cost 5",
+            "balance 0, cost 5"
+          ],
+          "answer": 2,
+          "feedback": [
+            "This tests a rejected below-boundary case.",
+            "This tests an above-boundary case.",
+            "Equality distinguishes >= from >.",
+            "This tests a rejected below-boundary case."
+          ]
+        },
+        {
+          "prompt": "After correcting a bug, why rerun previously passing cases?",
+          "choices": [
+            "To prove correctness for every possible input",
+            "To make the compiler accept comments",
+            "To avoid inspecting state ever again",
+            "To check whether the fix broke earlier behavior"
+          ],
+          "answer": 3,
+          "feedback": [
+            "A finite set of tests does not prove all possible cases.",
+            "Comments are unrelated to regression tests.",
+            "State inspection can still be useful.",
+            "Regression checks detect unintended changes to established behavior."
+          ]
+        }
+      ],
+      "guided": {
+        "title": "Debug a counter",
+        "objective": "Reproduce, trace and correct an off-by-one bug.",
+        "task": "Specification: print exactly the numbers 1 through 3. Create and run the intentionally faulty Program.cs shown below. Trace i for each iteration and modify the condition. Record expected vs actual output and verify the fix. Then change the target upper bound to 1 and 0 in a variable-based version.",
+        "cases": [
+          "Corrected limit 3 → 1, 2, 3",
+          "Limit 1 → 1",
+          "Limit 0 → no numbers"
+        ],
+        "hints": [
+          "Count the values that satisfy i < 3 when i begins at 1.",
+          "Check the equality case; do not add an unrelated print after the loop."
+        ],
+        "stretch": "Extract printing into a local void function that accepts the upper limit.",
+        "starter": "using System;\n\nfor (int i = 1; i < 3; i++)\n{\n    Console.WriteLine(i);\n}"
+      },
+      "independent": {
+        "title": "Repair a credit kiosk",
+        "objective": "Plan, debug and test a new small system.",
+        "task": "Write a kiosk starting with 6 credits. Commands spend (cost 3), add (adds 2) and quit. Spending at exactly 3 credits is allowed, spending below 3 is refused; invalid input must not alter credits; EOF exits. Before coding, write the state, allowed transitions and tests. Create a local function that checks affordability. Record any defect, its smallest reproducing sequence, fix and regression result.",
+        "cases": [
+          "spend, spend, spend, quit → 3, 0, Refused, exit",
+          "spend, add, spend, quit → 3, 5, 2, exit",
+          "unknown, spend, quit → Unknown, 3, exit",
+          "quit or EOF immediately → exit"
+        ],
+        "hints": [],
+        "stretch": "Add a maximum balance of 10 and test equality at the cap."
+      },
+      "review": "Explain the difference between a build, a runtime failure and a failed behavioral test. Review your evidence: can you independently plan, trace, implement and debug a small command-driven program? Proceed to the cumulative assessment and capstone only after practicing the preceding skills.",
+      "refs": [
+        [
+          "Microsoft Learn: C# statements",
+          "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/statements/"
+        ],
+        [
+          "Atlas: Unit and regression testing; Invariants; Boundary conditions",
+          "index.html#library"
+        ]
+      ]
+    }
+  ],
+  "assessment": [
+    {
+      "prompt": "Trace: int charge = 9; charge -= 4; charge *= 2; Console.WriteLine(charge);",
+      "choices": [
+        "5",
+        "10",
+        "14",
+        "18"
+      ],
+      "answer": 1,
+      "feedback": [
+        "That is the value before multiplying.",
+        "(9 − 4) × 2 = 10.",
+        "This is not the result of subtracting before multiplying.",
+        "This ignores the subtraction."
+      ]
+    },
+    {
+      "prompt": "What is 11 % 4?",
+      "choices": [
+        "2",
+        "2.75",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "feedback": [
+        "2 is the integer quotient.",
+        "2.75 is the real-valued quotient.",
+        "11 = 2 × 4 + 3.",
+        "4 is the divisor."
+      ]
+    },
+    {
+      "prompt": "A gate opens if (hasKey && health > 0). Which state opens it?",
+      "choices": [
+        "hasKey false, health 10",
+        "hasKey true, health 0",
+        "hasKey false, health 0",
+        "hasKey true, health 1"
+      ],
+      "answer": 3,
+      "feedback": [
+        "The key condition is false.",
+        "Health must be strictly positive.",
+        "Neither condition holds.",
+        "Both conditions hold."
+      ]
+    },
+    {
+      "prompt": "What prints?\nfor (int i = 0; i < 3; i++) { if (i == 1) { continue; } Console.WriteLine(i); }",
+      "choices": [
+        "0 then 2",
+        "0 then 1 then 2",
+        "0 only",
+        "1 then 2"
+      ],
+      "answer": 0,
+      "feedback": [
+        "continue skips printing 1; the for update still runs.",
+        "The iteration at 1 skips the print.",
+        "continue does not exit the loop.",
+        "0 is printed on the first iteration."
+      ]
+    },
+    {
+      "prompt": "What prints?\nint n = 2; n = Double(n); Console.WriteLine(n);\nstatic int Double(int value) { return value * 2; }",
+      "choices": [
+        "2",
+        "4",
+        "0",
+        "The name Double makes this invalid"
+      ],
+      "answer": 1,
+      "feedback": [
+        "The returned value is assigned to n.",
+        "The call returns 4 and the assignment stores it.",
+        "There is no assignment of zero.",
+        "Double is a valid local function identifier in this context."
+      ]
+    },
+    {
+      "prompt": "A command program reaches end-of-input. What may Console.ReadLine() return?",
+      "choices": [
+        "The previous command",
+        "Always an empty string",
+        "null",
+        "Always the string \"quit\""
+      ],
+      "answer": 2,
+      "feedback": [
+        "ReadLine does not repeat the previous line at EOF.",
+        "An empty line and EOF are distinct.",
+        "null represents no further line available.",
+        "quit is a command chosen by the programmer, not EOF behavior."
+      ]
+    },
+    {
+      "prompt": "A function allows movement when energy >= 3. Which values form a focused boundary test set?",
+      "choices": [
+        "0, 10, 20",
+        "1, 5, 9",
+        "3, 3, 3",
+        "2, 3, 4"
+      ],
+      "answer": 3,
+      "feedback": [
+        "This omits the exact threshold and adjacent values.",
+        "This omits equality at the threshold.",
+        "This repeats equality without testing adjacent behavior.",
+        "These cover just below, equal and just above the threshold."
+      ]
+    },
+    {
+      "prompt": "What does a successful dotnet build establish?",
+      "choices": [
+        "The project compiled successfully; behavior still needs checks",
+        "Every input produces correct output",
+        "There are no logic errors",
+        "The program has already been run"
+      ],
+      "answer": 0,
+      "feedback": [
+        "Compilation success is not evidence of behavioral correctness.",
+        "Compilation cannot establish correctness for all inputs.",
+        "Logic errors can remain in valid code.",
+        "build does not launch the program."
+      ]
+    }
+  ],
+  "capstone": {
+    "title": "The sealed ruins — text-based dungeon crawler",
+    "intro": "Build a small turn-based expedition from a blank Program.cs. You are given behavior and acceptance cases, not an implementation. Use only concepts taught in Chapter 1. The map is a straight three-room corridor, not a generated maze. The challenge is reasoning about persistent state and valid transitions.",
+    "state": [
+      "Room number 0 (entrance), 1 (vault), 2 (sealed gate). Start in room 0.",
+      "Health starts at 8; maximum 8. A single potion is available. The key is initially uncollected.",
+      "A hazard triggers on each successful move into room 1; subtract 3 health. If health becomes 0 or less, clamp it to 0, declare defeat, and end the game immediately. No other commands cost health."
+    ],
+    "rules": [
+      "look: report current room, health, possession of the key, and whether the potion remains. No state change.",
+      "east / west: move one room if within 0–2. Otherwise report Blocked with no state change. Successful entry into room 1 triggers the hazard, even on a return trip.",
+      "take: only in room 1 and only before the key was collected; acquire the key once. Otherwise report that no key can be taken, without changing state.",
+      "heal: if the potion is available and health is below 8, restore up to 3 health, capped at 8, and consume the potion. At full health or after consumption, refuse without changing state.",
+      "open: only in room 2 with the key; announce victory and exit immediately. Otherwise report that the gate cannot be opened, with no state change.",
+      "quit or end-of-input: exit cleanly without victory or defeat. Unknown or empty commands must not change state. Commands are exact lower-case text."
+    ],
+    "constraints": [
+      "Use scalar int, bool and string/string? variables, expressions, branches, loops and local functions. No classes, collections, recursion, random generation, graphics, or external packages are required.",
+      "Use at least two purposeful local functions: one returns a calculated or Boolean value and one performs a display action. Pass state explicitly.",
+      "Health stays between 0 and 8; room stays between 0 and 2. The key and potion state persist between turns. Do not process another command after victory, defeat or quitting.",
+      "Print a clear response to commands; exact prose is flexible except the behavior must be observable. No AI-generated solution or step-by-step implementation. Documentation and syntax reference are permitted."
+    ],
+    "cases": [
+      [
+        "Initial status",
+        "look, quit",
+        "room 0, health 8, no key, potion available; clean exit"
+      ],
+      [
+        "Victory",
+        "east, take, east, open",
+        "room 1 costs 3 health (5); key acquired; room 2; victory"
+      ],
+      [
+        "No key",
+        "east, east, open, look, quit",
+        "open refused; room 2, health 5, no key"
+      ],
+      [
+        "Boundary movement",
+        "west, look, quit",
+        "blocked; room 0, health 8 unchanged"
+      ],
+      [
+        "Single key",
+        "east, take, take, look, quit",
+        "second take refused; health 5, key true"
+      ],
+      [
+        "Potion refusal",
+        "heal, look, quit",
+        "health 8 and potion still available"
+      ],
+      [
+        "Potion use",
+        "east, heal, heal, look, quit",
+        "health restored to 8; potion consumed once; second heal refused"
+      ],
+      [
+        "Defeat",
+        "east, west, east, west, east, look",
+        "health 5 → 2 → 0; defeat on last east; queued look not processed"
+      ],
+      [
+        "Invalid input",
+        "xyz, [empty line], look, quit",
+        "unknown responses; initial state unchanged"
+      ],
+      [
+        "End of input",
+        "EOF immediately or after look",
+        "clean exit; no victory or defeat"
+      ],
+      [
+        "Far boundary",
+        "east, east, east, look, quit",
+        "third east blocked; room 2, health 5"
+      ]
+    ],
+    "stretch": [
+      "Add a second hazard-free room with a new valid boundary and update tests.",
+      "Add a help command explaining valid actions without changing state.",
+      "Allow one additional healing supply using an int count rather than a bool."
+    ],
+    "review": [
+      "Explain every state variable and why it persists between commands.",
+      "Trace a victory and a defeat sequence by hand, including state after each command.",
+      "Explain how the loop terminates and how the functions support the design.",
+      "Show your working program and manual acceptance results. Identify at least one bug or boundary case you checked, and record any assistance."
+    ]
+  },
+  "syllabus": [
+    "Programming Fundamentals",
+    "Object-Oriented Programming",
+    "Data Structures and Algorithms",
+    "Computational Mathematics",
+    "Graphics and Visualization",
+    "Procedural Generation",
+    "Graph Theory and Navigation",
+    "Simulation Systems",
+    "Autonomous Agents",
+    "Software Engineering and Integration"
+  ]
+};
+const KEY='sector-d-learning-curriculum-v1', ATLAS='sector-d-learning-v1', PRACTICE='sector-d-learning-practice-v1';
+const ids=COURSE.lessons.map(l=>l.id);const validId=x=>ids.includes(x)||x==='ch01-assessment'||x==='ch01-capstone';
+const blank=()=>({studied:[],practiced:[],quizzes:{}});let storageOK=true;let state=blank();
+function normalize(v){if(!v||typeof v!=='object'||!Array.isArray(v.studied)||!Array.isArray(v.practiced)||!v.studied.every(x=>typeof x==='string')||!v.practiced.every(x=>typeof x==='string')||!v.quizzes||typeof v.quizzes!=='object'||Array.isArray(v.quizzes))throw Error('Invalid curriculum data');let out={studied:[...new Set(v.studied.filter(validId))],practiced:[...new Set(v.practiced.filter(validId))],quizzes:{}};for(const [id,result] of Object.entries(v.quizzes)){let total=id==='ch01-assessment'?COURSE.assessment.length:COURSE.lessons.find(l=>l.id===id)?.quiz.length;if(total!==undefined&&result&&Number.isInteger(result.correct)&&result.correct>=0&&result.correct<=total&&result.total===total)out.quizzes[id]={correct:result.correct,total};}return out}
+try{const raw=localStorage.getItem(KEY);if(raw)state=normalize(JSON.parse(raw))}catch{storageOK=false}
+const main=document.querySelector('#main'),nav=document.querySelector('#nav');const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const li=items=>`<ul>${items.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;const paragraphs=items=>items.map(x=>`<p>${esc(x)}</p>`).join('');const pre=s=>`<pre><code>${esc(s)}</code></pre>`;const sec=(title,content)=>`<section class="panel"><h2 style="margin-top:0">${esc(title)}</h2>${content}</section>`;
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch{storageOK=false}navRender();const msg=document.querySelector('#storage-message');if(msg)msg.textContent=storageOK?'Progress saved in this browser.':'Storage unavailable: export progress before leaving.'}
+let page='overview';const validPages=['overview',...ids,'ch01-assessment','ch01-capstone','progress'];
+function navRender(){let studied=ids.filter(id=>state.studied.includes(id)).length,practiced=ids.filter(id=>state.practiced.includes(id)).length;let n=(id,title,sub='')=>`<button data-page="${id}" ${page===id?'aria-current="page"':''}>${esc(title)}${sub?`<span>${esc(sub)}</span>`:''}</button>`;nav.innerHTML=`${n('overview','Course overview')}<h2>Chapter 01 / Fundamentals</h2>${COURSE.lessons.map((l,i)=>n(l.id,`1.${i+1} ${l.title}`,`${state.studied.includes(l.id)?'Studied':'Not studied'} · ${state.practiced.includes(l.id)?'Practiced':'Practice pending'}`)).join('')}${n('ch01-assessment','Cumulative assessment')}${n('ch01-capstone','Dungeon crawler capstone')}${n('progress','Progress / export')}<div class="nav-progress"><h2>Chapter progress</h2><div class="progress" role="progressbar" aria-label="Sections studied" aria-valuemin="0" aria-valuemax="6" aria-valuenow="${studied}"><span style="width:${studied/6*100}%"></span></div><small>${studied}/6 studied · ${practiced}/6 practiced</small></div>`;nav.querySelectorAll('button').forEach(b=>b.onclick=()=>{location.hash=b.dataset.page})}
+function footer(){return `<div class="footer">Chapter 1 · content reviewed; runtime validation pending · no learner mastery inferred. C# examples statically reviewed; not executed here because .NET is unavailable. Browser progress is local to this origin. <span id="storage-message">${storageOK?'':'Storage unavailable: export progress before leaving.'}</span></div>`}
+function overview(){return `<div class="eyebrow">Curriculum / Master syllabus</div><h1>Applied Computer Science with C#</h1><p class="muted">From programming fundamentals to autonomous simulated worlds.</p><div class="notice"><strong>Chapter 1 is available for review and practice.</strong> Runtime validation is pending. Six lessons, guided and independent exercises, a cumulative assessment and capstone. Later chapters are a roadmap, not yet authored. No mastery is assumed.</div>${sec('Start here',`<p>Use a separate console project; the existing Sector D codebase is not required. Work in order, run and explain your own code, and use documentation when needed. During guided practice ask for hints; during independent assessment disable AI code generation. Save your source and evidence privately.</p><button class="primary" data-go="${ids.find(id=>!state.studied.includes(id))||'ch01-assessment'}">${ids.every(id=>state.studied.includes(id))?'Review assessment':'Open next unstudied section'}</button>`)}${sec('Master syllabus',`<ol class="roadmap">${COURSE.syllabus.map((title,i)=>`<li><b>${String(i+1).padStart(2,'0')}</b>${esc(title)}<small>${i===0?'Available · validation pending':'Planned'}</small></li>`).join('')}<li><b>FINAL</b>A Living Procedural World<small>Planned</small></li></ol>`)}${sec('Chapter 1 prerequisite map',`<p>Every section depends on the preceding sections. No classes, collections, LINQ, recursion, graphical framework or external packages are assumed.</p><ol>${COURSE.lessons.map(l=>`<li><strong>${esc(l.title)}</strong> — ${esc(l.prereq)}</li>`).join('')}</ol><p>The capstone uses scalar variables, selection, iteration, local functions and manual tests. Classes and collections enter in later chapters.</p>`)}${footer()}`}
+function quiz(id,questions,independent=false){return `<form id="quiz" data-id="${id}"><p class="muted">${independent?'Complete all questions independently before checking.':'Predict first, then check your reasoning. Select one answer per question.'} Results measure quiz performance, not mastery.</p>${questions.map((q,i)=>`<div class="question"><fieldset><legend>${i+1}. ${esc(q.prompt)}</legend>${q.choices.map((a,j)=>`<label class="option"><input type="radio" name="q${i}" value="${j}" required>${esc(a)}</label>`).join('')}</fieldset><div class="feedback" id="feedback-${i}" hidden></div></div>`).join('')}<div class="actions"><button class="primary" type="submit">Check answers</button><button type="button" id="retry">Retry quiz</button><span id="quiz-result" role="status">${state.quizzes[id]?`Last attempt: ${state.quizzes[id].correct}/${state.quizzes[id].total}`:''}</span></div></form>`}
+function exercise(x,independent=false){return `<h3>${esc(x.title)}</h3><p class="label">Objective</p><p>${esc(x.objective)}</p><p class="label">Task</p><p>${esc(x.task)}</p>${x.starter?`<p class="label">Intentionally faulty starter</p>${pre(x.starter)}`:''}<p class="label">Acceptance cases</p>${li(x.cases)}${!independent?x.hints.map((h,i)=>`<details><summary>Reveal hint ${i+1}</summary><p>${esc(h)}</p></details>`).join(''):'<p class="muted">Independent challenge: use only this section and its prerequisites. Documentation permitted; no AI-generated solution.</p>'}<details><summary>Optional stretch</summary><p>${esc(x.stretch)}</p></details>`}
+function checks(id,assessment=false){return `<div class="panel checks"><h3 style="margin-top:0">Your progress</h3><label><input type="checkbox" data-check="studied" data-id="${id}" ${state.studied.includes(id)?'checked':''}>${assessment?'Reviewed requirements':'Studied this section'}</label><label><input type="checkbox" data-check="practiced" data-id="${id}" ${state.practiced.includes(id)?'checked':''}>${assessment?'Attempted independently and recorded evidence':'Practiced guided and independent tasks'}</label><p class="muted">Self-reported progress only. Record assessment evidence in your private learner-progress notes; mastery requires review.</p></div>`}
+function lesson(l){let i=ids.indexOf(l.id);return `<div class="eyebrow">Chapter 01 / Section 1.${i+1}</div><h1>${esc(l.title)}</h1><p class="muted">Prerequisites: ${esc(l.prereq)}</p>${sec('Learning objectives',li(l.objectives))}${sec('Theory',paragraphs(l.theory))}${sec('C# implementation',l.setup?paragraphs(l.syntax.slice(0,2))+pre(l.setup)+paragraphs(l.syntax.slice(2)):paragraphs(l.syntax))}${sec('Worked examples',l.examples.map(e=>`<h3>${esc(e.title)}</h3>${pre(e.code)}<div class="label">Expected behavior (not executed here)</div>${pre(e.output)}<p>${esc(e.reasoning)}</p>`).join('')+`<div class="notice"><strong>Common mistake.</strong> ${esc(l.misconception)}</div>`)}${sec('Knowledge quiz',quiz(l.id,l.quiz))}${sec('Guided practice',exercise(l.guided))}${sec('Independent challenge',exercise(l.independent,true))}${sec('Review',`<p>${esc(l.review)}</p><h3>References</h3>${li(l.refs.map(r=>r[0])).replace(/<ul>[\s\S]*<\/ul>/,`<ul>${l.refs.map(r=>`<li><a href="${esc(r[1].startsWith('index.html')?'https://jc-noel.github.io/sector-d-learning/#library':r[1])}" target="_blank" rel="noopener noreferrer">${esc(r[0])} ↗</a></li>`).join('')}</ul>`)}`)}${checks(l.id)}<div class="actions">${i?`<button data-go="${ids[i-1]}">Previous section</button>`:'<button data-go="overview">Overview</button>'}<button class="primary" data-go="${ids[i+1]||'ch01-assessment'}">${i===ids.length-1?'Cumulative assessment':'Next section'}</button></div>${footer()}`}
+function assessment(){return `<div class="eyebrow">Chapter 01 / Cumulative assessment</div><h1>Demonstrate your understanding</h1><div class="notice">Independent mode. Documentation and syntax references are permitted. No AI-generated code, solution pseudocode or step-by-step answers. Record any assistance. Do not treat a quiz score as mastery.</div>${sec('Part A · Knowledge check',quiz('ch01-assessment',COURSE.assessment,true))}${sec('Part B · Explain and trace',li(['Explain source, compiler, runtime and the difference between build and run.','Trace this state sequence on paper: balance = 10; spend 4; attempt to spend 7; add 3. Spending is allowed only when affordable. Explain each resulting value.','Explain why a returning local function does not update an int argument unless the caller stores the returned result.','Explain how a while command loop exits on both quit and end-of-input.']))}${sec('Part C · Independent implementation',`<p>Implement a signal relay. Start with 6 units of power. Commands send (cost 2 if affordable), charge (adds 3 up to maximum 6), status, and quit. Invalid commands do not change state; end-of-input exits. Use at least one returning local function. Write tests before implementing.</p>${li(['send, send, send, send, status, quit → power 4, 2, 0, refused, status 0, exit','send, charge, status, quit → 4, 6, status 6, exit','other, status, quit → Unknown, status 6, exit','EOF exits; no negative power or power above 6'])}`)}${sec('Part D · Debugging',`<p>This faulty program should subtract 2 from the current energy on each of two iterations and print 3, then 1. Predict its actual output, identify the faulty state update, repair it, and explain how you would test 0 and 1 iterations if the loop limit were a variable.</p>${pre('using System;\n\nint energy = 5;\nfor (int i = 0; i < 2; i++)\n{\n    energy = 5 - 2;\n    Console.WriteLine(energy);\n}')}<p>Submit your own explanation and corrected program. No solution is included.</p>`)}${sec('Review gate',li(['Explain and trace the core concepts.','Complete the unfamiliar signal relay without generated code.','Repair the debugging example and verify boundary behavior.','Complete the capstone and explain key decisions.','Reassess any competency that needed substantial assistance. No arbitrary passing percentage.']))}${checks('ch01-assessment',true)}<div class="actions"><button data-go="${ids[5]}">Review section 1.6</button><button class="primary" data-go="ch01-capstone">Open capstone</button></div>${footer()}`}
+function capstone(){const c=COURSE.capstone;return `<div class="eyebrow">Chapter 01 / Capstone</div><h1>${esc(c.title)}</h1><p>${esc(c.intro)}</p>${sec('State and world',li(c.state)+`<pre aria-label="Map">[0 Entrance] --- [1 Vault] --- [2 Sealed gate]\n         west ←                → east</pre>`)}${sec('Required commands',li(c.rules))}${sec('Constraints',li(c.constraints))}${sec('Acceptance cases',`<p>Restart the application between cases. Comma-separated commands represent separate input lines; [empty line] means press Enter without text; EOF means end-of-input. Record actual behavior next to expected behavior.</p><div class="table-scroll"><table><thead><tr><th>Case</th><th>Commands</th><th>Expected result</th></tr></thead><tbody>${c.cases.map(r=>`<tr>${r.map(v=>`<td>${esc(v)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`)}${sec('Stretch goals (optional)',li(c.stretch))}${sec('Mastery review',li(c.review)+`<p>Record evidence in your private learner-progress document. The course does not award mastery based on these checkboxes. Do not move to Chapter 2 before resolving missing competencies.</p>`)}${checks('ch01-capstone',true)}<div class="actions"><button data-go="ch01-assessment">Assessment</button><button class="primary" data-go="progress">Review progress</button></div>${footer()}`}
+function atlasArray(key){let raw=localStorage.getItem(key);if(!raw)return [];let a=JSON.parse(raw);if(!Array.isArray(a)||!a.every(x=>typeof x==='string'))throw Error('Invalid Atlas data');return a}
+function progressPage(){return `<div class="eyebrow">Curriculum / Local progress</div><h1>Learning evidence, not completion pressure</h1>${sec('Chapter 1',`<div class="table-scroll"><table><thead><tr><th>Section</th><th>Study</th><th>Practice</th><th>Last quiz</th></tr></thead><tbody>${[...COURSE.lessons.map(l=>[l.id,l.title]),['ch01-assessment','Cumulative assessment'],['ch01-capstone','Capstone']].map(([id,title])=>`<tr><td>${esc(title)}</td><td>${state.studied.includes(id)?'Yes':'Pending'}</td><td>${state.practiced.includes(id)?'Yes':'Pending'}</td><td>${state.quizzes[id]?`${state.quizzes[id].correct}/${state.quizzes[id].total}`:'—'}</td></tr>`).join('')}</tbody></table></div><p>Mastery is reviewed separately. Keep personal notes and code submissions in Obsidian or a private workspace.</p>`)}${sec('Transfer progress',`<p>Export includes the original Atlas schema-1 study/practice fields for this browser origin and a separate curriculum extension. Import merges study/practice identifiers and retains the imported latest quiz result per section. Old schema-1 exports without curriculum are accepted. This is the shared import/export screen for both the Atlas and the curriculum. Progress on the same website origin is shared; progress from the downloaded preview can be transferred here using an export.</p><div class="actions"><button id="export">Export combined progress</button><button id="import">Import progress</button><input id="upload" type="file" accept="application/json,.json" hidden></div><p id="message" role="status"></p>`)}${footer()}`}
+function merge(a,b){return [...new Set([...a,...b])]}
+function wire(){main.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{location.hash=b.dataset.go});main.querySelectorAll('[data-check]').forEach(c=>c.onchange=()=>{let k=c.dataset.check,id=c.dataset.id;state[k]=c.checked?merge(state[k],[id]):state[k].filter(x=>x!==id);save()});let form=document.querySelector('#quiz');if(form){let qs=page==='ch01-assessment'?COURSE.assessment:COURSE.lessons.find(l=>l.id===page).quiz;form.onsubmit=e=>{e.preventDefault();let values=new FormData(form),correct=0;qs.forEach((q,i)=>{let selected=Number(values.get('q'+i));let right=selected===q.answer;if(right)correct++;let f=document.querySelector('#feedback-'+i);f.hidden=false;f.textContent=(right?'Correct. ':'Review. ')+q.feedback[selected]+(right?'':' Correct answer: '+q.choices[q.answer]+'. '+q.feedback[q.answer]);});state.quizzes[page]={correct,total:qs.length};form.querySelectorAll('input,button[type=submit]').forEach(el=>el.disabled=true);document.querySelector('#quiz-result').textContent=`${correct}/${qs.length} · review each explanation`;save()};document.querySelector('#retry').onclick=()=>{form.reset();form.querySelectorAll('input,button[type=submit]').forEach(el=>el.disabled=false);form.querySelectorAll('.feedback').forEach(el=>{el.hidden=true;el.textContent=''});document.querySelector('#quiz-result').textContent='New attempt; previous result retained until checked.'}}
+const exp=document.querySelector('#export');if(exp){exp.onclick=()=>{try{let v={schema:1,studied:atlasArray(ATLAS),practiced:atlasArray(PRACTICE),curriculum:state};let url=URL.createObjectURL(new Blob([JSON.stringify(v,null,2)],{type:'application/json'}));let a=document.createElement('a');a.href=url;a.download='sector-d-progress.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);document.querySelector('#message').textContent='Progress exported.'}catch{document.querySelector('#message').textContent='Could not read stored Atlas progress; no data exported.'}};document.querySelector('#import').onclick=()=>document.querySelector('#upload').click();document.querySelector('#upload').onchange=async e=>{let input=e.target, msg=document.querySelector('#message');try{let file=input.files[0];if(!file)return;let v=JSON.parse(await file.text());if(v.schema!==1||!Array.isArray(v.studied)||!v.studied.every(x=>typeof x==='string')||(v.practiced!==undefined&&(!Array.isArray(v.practiced)||!v.practiced.every(x=>typeof x==='string'))))throw Error();let incoming=v.curriculum===undefined?blank():normalize(v.curriculum);let study=merge(atlasArray(ATLAS),v.studied),practice=merge(atlasArray(PRACTICE),v.practiced||[]);let combined={studied:merge(state.studied,incoming.studied),practiced:merge(state.practiced,incoming.practiced),quizzes:{...state.quizzes,...incoming.quizzes}};localStorage.setItem(ATLAS,JSON.stringify(study));localStorage.setItem(PRACTICE,JSON.stringify(practice));localStorage.setItem(KEY,JSON.stringify(combined));state=combined;render(false);document.querySelector('#message').textContent='Progress merged.'}catch{msg.textContent='Import failed. Check the schema and storage availability.'}finally{input.value=''}}}}
+function render(scroll=true){const requested=location.hash.slice(1);page=validPages.includes(requested)?requested:'overview';navRender();main.innerHTML=page==='overview'?overview():page==='progress'?progressPage():page==='ch01-assessment'?assessment():page==='ch01-capstone'?capstone():lesson(COURSE.lessons.find(l=>l.id===page));wire();if(scroll){window.scrollTo(0,0);main.focus({preventScroll:true})}}
+window.addEventListener('hashchange',()=>render());window.addEventListener('pageshow',e=>{if(e.persisted)location.reload()});render(false);
+</script></body></html>
