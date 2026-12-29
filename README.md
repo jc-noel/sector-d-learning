@@ -17,16 +17,10 @@ Categorize new concepts under existing disciplines when possible. Keep shared co
 
 Add a dated changelog entry, advance only the reviewed project's checkpoint, validate topic/lesson IDs, links and progress compatibility, then commit. Do not claim tests or deployment were verified unless actually checked. Both source repositories are private; publish educational summaries and original exercises only, never private source code, credentials, unpublished sensitive details or personal learner records. Source links require access to the appropriate repository.
 
-Progress is local to each browser. Export and import via the Updates page to transfer it. The learning path and demonstrations are suggested teaching aids, not project requirements.
+The Knowledge Library, Bookshelf and Interactive Lab are the primary site sections.
 
 Initial checkpoint: 2026-12-10 / 4d8f79f96737830fdaaa82ed04a0b00608ddebfe. Static code inspection; no application build/test run.
 
 ## Practice guides
 
-Every guided topic should have an original small practice task in `DATA.practice`, keyed by its stable topic ID. Include a challenge, C# starter code (intentionally incomplete), expected results, a hint, a stretch task, and optionally a reputable free resource. Add a matching practice entry whenever adding a new guided topic; revise existing exercises when appropriate without changing IDs. Keep reading and practice progress independent. Both are stored locally and included in the schema-1 export (older exports without `practiced` remain supported). Learning-only updates should add a changelog entry without changing either application review checkpoint. The accepted curriculum has a separate release process; routine Atlas reviews do not modify it.
-
-## Curriculum
-
-The [Curriculum](curriculum-chapter-01.html) adds Applied Computer Science with C# alongside the existing reference Atlas. Chapter 1 includes six lessons, practice, quizzes, a cumulative assessment and the Sealed Ruins capstone. Later chapters remain planned. Chapter 1 content has been reviewed; browser and C# execution validation remain pending. It does not establish learner mastery.
-
-Both pages share the original browser-local Atlas study and practice keys, plus `sector-d-learning-curriculum-v1` for separate course progress. The Updates page links to the common progress screen, which exports schema-1 data with an optional `curriculum` extension and accepts older schema-1 exports. Do not publish private learner records or assessment submissions. No application source review checkpoint has changed.
+Every guided topic should have an original small practice task in `DATA.practice`, keyed by its stable topic ID. Include a challenge, C# starter code (intentionally incomplete), expected results, a hint, a stretch task, and optionally a reputable free resource. Add a matching practice entry whenever adding a new guided topic; revise existing exercises when appropriate without changing IDs. Keep reading and practice progress independent. Existing browser-local progress keys are retained for compatibility. Learning-only updates should add a changelog entry without changing either application review checkpoint.
